@@ -1,0 +1,43 @@
+# ===== Salidas de compilacion =====
+out/
+out_pbt/
+build/
+bin/
+*.class
+
+# ===== Estado generado en tiempo de ejecucion =====
+# Archivo de persistencia que crea el Servidor Central al ejecutarse.
+datos_servientrega.txt
+
+# ===== IntelliJ IDEA =====
+.idea/
+*.iws
+.kotlin
+
+# ===== Eclipse =====
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+
+# ===== NetBeans =====
+/nbproject/private/
+/nbbuild/
+/nbdist/
+/.nb-gradle/
+
+# ===== VS Code =====
+.vscode/
+
+# ===== Scripts temporales de construccion =====
+construir_jar.ps1
+commit_inicial.ps1
+javadoc_err.txt
+*.tmp.ps1
+
+# ===== Sistema operativo =====
+.DS_Store
+Thumbs.db
