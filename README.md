@@ -16,6 +16,12 @@ moderna.
 
 Academic desktop software simulating parcel logistics. A Java Swing warehouse client and courier client communicate with a central server over TCP sockets; MVC separates UI, communication and domain logic. The repository includes a runnable JAR, JavaDoc, manuals and a custom Java test suite, including end-to-end client/server tests. It is an educational simulation, not an official commercial Servientrega application.
 
+## Vista previa de la interfaz
+
+Formulario de recepción de bodega renderizado desde los componentes Swing del proyecto en modo de demostración sin conexión al servidor, con dimensiones y valor de un paquete ficticio. Se adaptó únicamente el contenedor de captura para visualizar el panel sin una pantalla física; no se modificó el código del repositorio.
+
+![Formulario de registro de paquete con cálculo de volumen y flete de ejemplo](docs/screenshots/warehouse.png)
+
 ## ✨ Características
 
 - **Arquitectura cliente–servidor** real sobre sockets TCP (puerto `5000`): un
