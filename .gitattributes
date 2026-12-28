@@ -1,0 +1,2 @@
+# Exclude generated API documentation from repository language statistics.
+JavaDoc/** linguist-documentation
