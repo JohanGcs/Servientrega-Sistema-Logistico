@@ -12,6 +12,10 @@ moderna.
 
 ---
 
+## English overview
+
+Academic desktop software simulating parcel logistics. A Java Swing warehouse client and courier client communicate with a central server over TCP sockets; MVC separates UI, communication and domain logic. The repository includes a runnable JAR, JavaDoc, manuals and a custom Java test suite, including end-to-end client/server tests. It is an educational simulation, not an official commercial Servientrega application.
+
 ## ✨ Características
 
 - **Arquitectura cliente–servidor** real sobre sockets TCP (puerto `5000`): un
@@ -163,13 +167,23 @@ La suite está en `test/prueba/` como programas estándar de Java (sin librería
 externas): pruebas de propiedad del modelo, un smoke test de datos semilla, una
 prueba del protocolo y dos pruebas de integración cliente–servidor.
 
-```bash
-# Compilar pruebas contra las clases ya compiladas
-javac -encoding UTF-8 -cp build/classes -d build/test (Get-ChildItem -Recurse -Filter *.java -Path test).FullName
+**Windows (PowerShell):**
 
-# Ejecutar una prueba (ejemplo)
+```powershell
+javac -encoding UTF-8 -d build/classes (Get-ChildItem -Recurse -Filter *.java -Path src).FullName
+javac -encoding UTF-8 -cp build/classes -d build/test (Get-ChildItem -Recurse -Filter *.java -Path test).FullName
 java -cp "build/classes;build/test" prueba.PruebaCalculoFlete
 ```
+
+**Linux / macOS (shell):**
+
+```bash
+javac -encoding UTF-8 -d build/classes $(find src -name "*.java")
+javac -encoding UTF-8 -cp build/classes -d build/test $(find test -name "*.java")
+java -cp "build/classes:build/test" prueba.PruebaCalculoFlete
+```
+
+For a closer look at the integration scenarios, see [PruebaIntegracionControladorServidor](test/prueba/PruebaIntegracionControladorServidor.java) and [PruebaIntegracionExtremoAExtremo](test/prueba/PruebaIntegracionExtremoAExtremo.java).
 
 > Las pruebas de integración abren el puerto `5000`; ciérrese cualquier Servidor
 > Central en ejecución antes de correrlas.
